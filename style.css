@@ -1,0 +1,361 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+@keyframes slider{
+  from{
+    transform: translateX(-100%);
+    opacity: 0;
+  } to{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/*  only header section */
+.logo{
+  width: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  /* box-shadow: 1px 1px 2px rgba(15, 3, 3, 0.644); */
+}
+
+header{
+  width: 100%;
+  display: flex;
+  padding: 0.5rem 2rem;
+  justify-content: space-between;
+  background-color: #0B1F45;
+  color: white;
+  align-items: center;
+  justify-items: center;
+  align-content: center;
+  top: 0;
+  z-index: 50;
+  position: fixed;
+  
+}
+
+.menus{
+display: flex;
+flex-direction: rom;
+gap: 2rem;
+}
+
+.menus a{
+text-decoration: none;
+font-size: 18px;
+color: white;
+font-size: 20px;
+}
+
+.menus a:hover{
+  color: #D4AF37;
+}
+
+.handburger{
+ font-size: 22px;
+ display: none;
+}
+
+/* header section ending */
+
+
+
+/* only home section */
+.home{
+  width: 100%;
+  height: 50vh;
+  overflow: hidden;
+
+}
+
+.sectionText{
+  color:rgba(143, 88, 6, 0.959);
+  text-align: center;
+animation: slider 1s ease-in-out;
+margin-top: 2rem;
+}
+
+.home img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  overflow: hidden; 
+  
+}
+
+.homeText{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  /* height: 100%;  */
+  position: absolute;
+  inset: 0;
+ padding: 2rem;
+  /* align-items: center; */
+  align-content: center;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background: linear-gradient(rgba(11, 234, 33, 0.534), rgba(24, 70, 24, 0.603));
+  text-align: center;
+  gap: 1rem;
+  height: 50vh;
+}
+
+.homeText p{
+  color: white;
+  font-size: 18px;
+}
+
+.btn-one{
+  background-color: #0B1F45;
+  padding: 0.5rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  color: white;
+  animation: slider 1s ease-in-out;
+}
+
+.btn-two{
+  background-color: #D4AF37;
+  padding: 0.5rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  color: white;
+  animation: slider 1s ease-in-out;
+}
+
+.btn-two:hover{
+  border: 1px solid  #0B1F45;
+background: rgba(128, 128, 128, 0.267);
+font-weight: bold;
+}
+
+.btn-one:hover{
+  border: 1px solid  #D4AF37;
+background: rgba(128, 128, 128, 0.267);
+font-weight: bold;
+}
+
+/* home section ending */
+
+/* about section */
+.about{
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 2rem;
+  gap: 1rem;
+}
+
+.about p{
+  font-size: 18px;
+}
+
+/* properity section */
+.propertie{
+  width: 100%;
+  margin-top: 2rem
+}
+
+.card{
+  /* width: 100%; */
+    height: 50vh;
+  display: flex;
+  gap: 4rem;
+  background-color: whitesmoke;
+  overflow: hidden;
+  margin: 2rem;
+  /* border-radius: 2rem; */
+  /* padding: 0.5rem; */
+}
+
+.card:hover{
+  transform: scale(1.02);
+}
+
+.cardText{
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 1rem;
+}
+
+.btn-three{
+  background-color: #0B1F45;
+  padding: 0.2rem;
+  text-align: center;
+  text-decoration: none;
+  color: rgba(236, 183, 8, 0.979);
+  font-size: 18px;
+  border-radius: 2rem;
+  width: 140px;
+  font-weight: bold;
+}
+
+.card img{
+  width: 350px;
+  object-fit: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  overflow: hidden;
+
+}
+
+/* service section */
+.serviceCard{
+  display: flex;
+  background-color: #0B1F45;
+  color: white;
+  padding: 2rem;
+  margin: 2rem;
+  border: 2px solid gold;
+  border-radius: 1rem;
+  gap: 1rem;
+}
+
+.serviceCard:hover{
+  scale: 1.02;
+}
+
+.serviceCard span{
+  color: orange;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.serviceCard p{
+  font-size: 18px;
+}
+
+/* contact section */
+.contact{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 2rem;
+}
+
+.contact h5{
+  font-size: 18px;
+  color: #0B1F45;
+}
+
+.contact p{
+  font-size: 18px;
+}
+
+.contact a{
+  text-decoration: none;
+  color: #0B1F45;
+}
+
+.contact i{
+  margin-right: 0.5rem;
+  text-align: justify;
+
+}
+
+/* footer section */
+footer{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 2rem;
+  background-color: #0B1F45;
+  color: white;
+  position: relative;
+}
+
+footer p{
+  font-size: 18px;
+}
+
+footer span{
+  font-size: 20px;
+  font-weight: bold;
+  color: #D4AF37;
+}
+
+footer a{
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+footer a:hover{
+  color: #D4AF37;
+}
+
+.chat{
+/* position: absolute; */
+right: 8px;
+font-size: 40px;
+top: 560px;
+position: fixed;
+color: green;
+}
+
+/* .fa-brands:hover{
+  color: green;
+} */
+
+
+
+
+/* only media qurery zone */
+@media (max-width:900px) {
+  .handburger{
+    display: flex;
+    cursor: pointer;
+  }
+
+  .menus{
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 40px;
+    gap: 4px;
+    background-color: #0B1F45;
+    padding: 1rem;
+    left: 0;
+    width: 100%;
+  }
+
+  .open{
+    display: flex;
+  }
+  
+/* home section only */
+.home{
+  height: 70vh;
+}
+
+.homeText{
+  height: 70vh;
+}
+
+/* home secton */
+
+/* proper section */
+.propertie{
+  display: grid;
+  grid-template-columns: repeat(1fr);
+}
+
+/* services section */
+.serviceContainer{
+display: grid;
+grid-template-columns: repeat(1fr);
+gap: 2px;
+  
+}
+}
+
+
+/* meida query ending */
