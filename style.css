@@ -346,6 +346,7 @@ color: green;
 .propertie{
   display: grid;
   grid-template-columns: 1fr;
+  justify-content: center;
 }
 
 /* services section */
@@ -353,7 +354,12 @@ color: green;
 display: grid;
 grid-template-columns: 1fr;
 gap: 2px;
+justify-items: center;
   
+}
+
+.serviceCard{
+  width: 400px;
 }
 }
 
