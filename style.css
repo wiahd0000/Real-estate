@@ -345,13 +345,13 @@ color: green;
 /* proper section */
 .propertie{
   display: grid;
-  grid-template-columns: repeat(1fr);
+  grid-template-columns: 1fr;
 }
 
 /* services section */
 .serviceContainer{
 display: grid;
-grid-template-columns: repeat(1fr);
+grid-template-columns: 1fr;
 gap: 2px;
   
 }
