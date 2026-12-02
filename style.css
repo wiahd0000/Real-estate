@@ -198,7 +198,7 @@ font-weight: bold;
 }
 
 .card img{
-  width: 350px;
+  width: 200px;
   object-fit: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -362,7 +362,7 @@ justify-content: center;
 }
 
 .serviceCard{
-  width: 250px;
+  width: 350px;
 }
 }
 
