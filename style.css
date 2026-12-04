@@ -5,6 +5,21 @@
   font-family: "Poppins", sans-serif;
 }
 
+  /* keyfram for anminaiton */
+  @keyframes btnslider {
+    from{
+      transform: translateY(100%);
+      opacity: 0;
+    }
+
+    to{
+      transform: translateY(0);
+      opacity: 1;
+    }  
+  }
+
+
+/* second keyfram */
 @keyframes slider{
   from{
     transform: translateX(-100%);
@@ -14,6 +29,8 @@
     opacity: 1;
   }
 }
+
+/* keyframe ending */
 
 /*  only header section */
 .logo{
@@ -118,7 +135,7 @@ margin-top: 2rem;
   border-radius: 2rem;
   text-decoration: none;
   color: white;
-  animation: slider 1s ease-in-out;
+  animation: btnslider 1s ease-in-out;
 }
 
 .btn-two{
@@ -127,7 +144,7 @@ margin-top: 2rem;
   border-radius: 2rem;
   text-decoration: none;
   color: white;
-  animation: slider 1s ease-in-out;
+    animation: btnslider 1s ease-in-out;
 }
 
 .btn-two:hover{

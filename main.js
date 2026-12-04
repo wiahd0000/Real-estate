@@ -36,4 +36,53 @@ setInterval(()=>{
     index = 0;
   }
   heroImage.src = images[index]
-}, 5000)
+}, 5000);
+
+
+// practice
+const user ={
+"name":"Wiah",
+"age": 2,
+"County": "Liberia"
+};
+
+const userdata = JSON.stringify(user, userdata);
+localStorage.setItem("user", userdata);
+
+localStorage.setItem(user); //to store data on website
+localStorage.getItem(user); // to retrived data from website
+localStorage.removeItem(user); // to clear data
+localStorage.parsal(user);
+
+
+// we use the strignify to convert to json
+const items={
+  "dell":"version-one",
+  "hp":"version-2",
+};
+
+const itemsneed = JSON.stringify(items);
+const parsal = JSON.parse(items);
+
+// promises, three states of promises
+// 1. pending 2. resolve 3. reject
+
+const payPromise = new Promise((resolve, reject) =>{
+  let payPromise = true;
+  if(payPromise){
+    resolve("payment was sucessful!")
+  } else{
+    reject("payment fail!")
+  }
+});
+
+// let domostrate promises using the restaurant example. 
+
+const firstPromise = new Promise((resolve, reject) => {
+  let completePromise = true;
+  if(completePromise){
+    resolve("delivery my promise");
+  } else{
+    reject("Unfortunately, not suceed.")
+  }
+});
